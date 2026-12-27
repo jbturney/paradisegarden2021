@@ -1,3 +1,2 @@
-# paradisegarden2021
-An old website made using FileZilla FTP at PACE University in 2021 (may be defunct in future)
-[Site](https://webpage.pace.edu/jt83237n)
+# Paradise Garden (2021 Uni Project)
+An old [website](https://webpage.pace.edu/jt83237n) made using replit and FileZilla FTP at PACE University in 2021 (may be defunct in future)
